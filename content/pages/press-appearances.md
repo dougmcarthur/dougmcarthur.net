@@ -6,6 +6,12 @@ slug: press-appearances
 <p class="lede">Press, radio, and notable appearances.</p>
 
 <article class="news-item">
+  <p class="post-date">December 3, 2026</p>
+  <h2><a href="https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/03/open-mics-led-to-big-things-for-local-artists" target="_blank" rel="noopener">Winnipeg Free Press: "Open mics led to big things for local artists"</a></h2>
+  <p>Ben Waldman's feature on Winnipeg's open mic scene highlights Sun Dogs, the songwriter round I organize, where Shawn Pallister has performed, and my regular spot at Sam Singer's open mic.</p>
+</article>
+
+<article class="news-item">
   <p class="post-date">June 22, 2014</p>
   <h2><a href="/backing-vocals-for-heart-mts-centre/">Backing vocals for Heart at MTS Centre</a></h2>
   <p>Sang live backing vocals for Heart during their closing rendition of Led Zeppelin's "Stairway to Heaven," as part of a gospel choir drawn from the World Village Gospel Choir. Jason Bonham on drums.</p>
