@@ -20,7 +20,7 @@ slug: press-appearances
 <article class="news-item">
   <p class="post-date">July 12, 2010</p>
   <h2><a href="/rooftops-wins-power-97-class-of-2010/">"Rooftops" wins Power 97's Class of 2010</a></h2>
-  <p>Broken Halo's "Rooftops" beat hundreds of local entries to win Power 97's River City Rocks Class of 2010, earning a summer of radio rotation and opening slots for Disturbed and Avenged Sevenfold at MTS Centre.</p>
+  <p>Broken Halo's "Rooftops" beat hundreds of local entries to win Power 97's River City Rocks Class of 2010, earning a summer of radio rotation.</p>
 </article>
 
 <article class="news-item">
