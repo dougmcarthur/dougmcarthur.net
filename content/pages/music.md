@@ -33,7 +33,7 @@ Track 3, "Draw the Line (Remix)".</p>
 
 <h3>Broken Halo: Stars Align EP</h3>
 <p class="meta">Released October 29, 2009</p>
-<p>Doug McArthur, vocals; Jared Daniels, guitar; Dan Poperechny, bass; Kyle Patterson, drums. The EP's lead single "Rooftops" won Power 97's Class of 2010.</p>
+<p>Doug McArthur, vocals; Jared Daniels, guitar; Devon Mymko, bass; Kyle Patterson, drums. The EP's lead single "Rooftops" won Power 97's Class of 2010.</p>
 <div class="embed"><iframe src="https://open.spotify.com/embed/album/1uAWzXXGIkIebxfJ07hCxu?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Broken Halo Stars Align EP on Spotify"></iframe></div>
 
 <h3>Broken Halo (self-titled)</h3>
